@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Journaltechnologiesinc is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
+Journal Technologies provides legal technology solutions, including the eCourt case management system for appellate, superior, municipal, traffic, probate, and drug courts, and specialized case management platforms such as eDefender for public defenders, eProsecutor for state, county, and city prosecutors, and eSupervision for probation, parole, and court services. The company also offers ancillary products eFile-it for electronic filing and ePay-it for online court‑associated fee payments, targeting courts, prosecutors, public defenders, and related justice agencies.
 
-**Areas:** Company
+**Areas:** Case Management · Courts · Prosecutors · Public Defenders · Probation · E‑File · Payments
 
 ## Journaltechnologiesinc on APIs.io
 
@@ -86,29 +86,33 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://equityzen.com/company/journaltechnologiesinc)
+- [Website](https://journaltech.com)
+- [Documentation](https://help.journaltech.com/)
+- [Blog](https://www.journaltech.com/blog)
+- [Terms of service](https://www.journaltech.com/tos)
+- [Privacy policy](https://www.journaltech.com/privacy-center?hsLang=en)
 
 ## API Evangelist rating
 
-**Kin Score 0.4** — minimal · rubric 0.30.0 · scored 2026-12-04
+**Kin Score 8.7** — minimal · rubric 0.30.0 · scored 2026-12-19
 
 | Facet | Score |
 |---|---|
-| Discoverability | 26.8 |
+| Discoverability | 48.2 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 0.0 |
-| Access clarity | 0.0 |
+| Developer ergonomics | 11.9 |
+| Access clarity | 17.0 |
 
-**Agent readiness 0.0** — human-only
+**Agent readiness 3.0** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | — |
+| MCP Server | documented (partial credit) |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
@@ -132,7 +136,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 7.1** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/journaltechnologiesinc/](https://apis.io/providers/journaltechnologiesinc/).
 
